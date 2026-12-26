@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-My name is Xian Fu. Now I’m a 3rd year MS student of the College of Intelligence and Computing, Tianjin University, supervised by Prof. [Jianye Hao](http://www.icdai.org/jianye.html). Before that, I got my Bachelor Degree from Jilin University, Tang Aoqing Honors Program (Computer Science) at 2022.
+My name is Xian Fu. I currently work at JD.com, one of China’s largest internet and e-commerce companies, where I have spent the past year and seven months—nearly two years—working on e-commerce search. My hands-on experience centers on LLM post-training for e-commerce search, covering relevance modeling, ranking, evaluation, and deployment. I am familiar with embedding models such as BERT, BGE-M3, and Qwen Embedding; LLMs including Qwen and Gemma; and ranking models including DNN, MMoE, DIN, and PPNet. I also use SQL extensively for data analysis and evaluation set construction.
+
+Before joining JD.com, I was a master’s student at the College of Intelligence and Computing, Tianjin University, supervised by Prof. [Jianye Hao](http://www.icdai.org/jianye.html). Before that, I received my bachelor’s degree from Jilin University’s Tang Aoqing Honors Program (Computer Science) in 2022.
 
 My research interests lie in (Evolutionary) Reinforcement Learning,  (Multimodal) Large Language Models, Representation Learning, and so on. In addition to these areas, I am interested in interdisciplinary projects in robotics, automation, and other AI-driven fields.
 
